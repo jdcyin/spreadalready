@@ -102,5 +102,20 @@
     ],
     "image": "images/cheeses/roquefort-la-cave.jpg",
     "tastedAt": ""
+  },
+  {
+    "id": "rubing",
+    "name": "Rubing (乳饼)",
+    "region": "Shilin, Yunnan, China",
+    "latitude": 24.7717,
+    "longitude": 103.2706,
+    "dateTasted": "2026-10-02",
+    "notes": [
+      "Jason: \"Less-salted halloumi with a lamb-y kick of taste.\"",
+      "Jezer: \"Hard tofu on entry that develops into a flavour bomb.\"",
+      "Bryan: \"Dry and light, desires more goat flavour. Better with the salt.\""
+    ],
+    "image": "images/cheeses/rubing.jpg",
+    "tastedAt": ""
   }
 ]
