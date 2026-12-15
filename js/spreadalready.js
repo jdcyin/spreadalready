@@ -364,7 +364,11 @@
 
     var meta = document.createElement('div');
     meta.className = 'card-meta';
-    var metaParts = [cheese.region, formatDate(cheese.dateTasted)].filter(Boolean);
+    var metaParts = [
+      cheese.region,
+      formatDate(cheese.dateTasted),
+      cheese.tastedAt ? 'Tasted in ' + cheese.tastedAt : ''
+    ].filter(Boolean);
     meta.textContent = metaParts.join(' · ');
     cardBody.appendChild(meta);
 

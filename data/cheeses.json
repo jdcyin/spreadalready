@@ -10,7 +10,7 @@
       "Gluey. Lightly salted. Calm without being upsetting. Tame fun (that doesn't last). Like meeting the girlies with newborns you haven't seen in a while"
     ],
     "image": "images/cheeses/boite-chaude.jpg",
-    "tastedAt": ""
+    "tastedAt": "Hong Kong"
   },
   {
     "id": "mango-ginger-white-stilton",
@@ -36,7 +36,7 @@
       "Baked it and dipped into it. Brilliant creamy smoothness."
     ],
     "image": "images/cheeses/camembert-du-bocage.jpg",
-    "tastedAt": ""
+    "tastedAt": "Hong Kong"
   },
   {
     "id": "ecir-de-laubrac",
@@ -52,7 +52,7 @@
       "\"Not goat forward, but goat backwards... goat on the back.\""
     ],
     "image": "images/cheeses/ecir-de-laubrac.jpg",
-    "tastedAt": ""
+    "tastedAt": "Hong Kong"
   },
   {
     "id": "ecir-frais-emballe",
@@ -68,7 +68,7 @@
       "\"A crowd please... a cheese for the masses. Art Basel reception cheese\"."
     ],
     "image": "images/cheeses/ecir-frais-emballe.jpg",
-    "tastedAt": ""
+    "tastedAt": "Hong Kong"
   },
   {
     "id": "rocamadour-fermier",
@@ -84,7 +84,7 @@
       "\"Charred French cheese.\""
     ],
     "image": "images/cheeses/rocamadour-fermier.jpg",
-    "tastedAt": ""
+    "tastedAt": "Hong Kong"
   },
   {
     "id": "roquefort-la-cave",
@@ -101,6 +101,21 @@
       "\"Yeah, bleu cheese to me. makes me wanna crumble it up and put it in a salad.\""
     ],
     "image": "images/cheeses/roquefort-la-cave.jpg",
-    "tastedAt": ""
+    "tastedAt": "Hong Kong"
+  },
+  {
+    "id": "rubing",
+    "name": "Rubing (乳餅)",
+    "region": "Shilin, Yunnan, China",
+    "latitude": 24.7717,
+    "longitude": 103.2706,
+    "dateTasted": "2026-10-02",
+    "notes": [
+      "Jason: \"Less-salted halloumi with a lamb-y kick of taste.\"",
+      "Jezer: \"Hard tofu on entry that develops into a flavour bomb.\"",
+      "Bryan: \"Dry and light, desires more goat flavour. Better with the salt.\""
+    ],
+    "image": "images/cheeses/rubing.jpg",
+    "tastedAt": "Shanghai, China"
   }
 ]
