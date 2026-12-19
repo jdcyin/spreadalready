@@ -10,7 +10,8 @@
       "Gluey. Lightly salted. Calm without being upsetting. Tame fun (that doesn't last). Like meeting the girlies with newborns you haven't seen in a while"
     ],
     "image": "images/cheeses/boite-chaude.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "mango-ginger-white-stilton",
@@ -23,7 +24,8 @@
       "Panacotta mango. Pitfruit tones (apricot). Sickly. It says, \"Not sure if I like cheese but I like yoghurt\""
     ],
     "image": "images/cheeses/mango-ginger-white-stilton.jpg",
-    "tastedAt": ""
+    "tastedAt": "",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "camembert-du-bocage",
@@ -36,7 +38,8 @@
       "Baked it and dipped into it. Brilliant creamy smoothness."
     ],
     "image": "images/cheeses/camembert-du-bocage.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "ecir-de-laubrac",
@@ -52,7 +55,8 @@
       "\"Not goat forward, but goat backwards... goat on the back.\""
     ],
     "image": "images/cheeses/ecir-de-laubrac.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "ecir-frais-emballe",
@@ -68,7 +72,8 @@
       "\"A crowd please... a cheese for the masses. Art Basel reception cheese\"."
     ],
     "image": "images/cheeses/ecir-frais-emballe.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "rocamadour-fermier",
@@ -84,7 +89,8 @@
       "\"Charred French cheese.\""
     ],
     "image": "images/cheeses/rocamadour-fermier.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "roquefort-la-cave",
@@ -101,7 +107,8 @@
       "\"Yeah, bleu cheese to me. makes me wanna crumble it up and put it in a salad.\""
     ],
     "image": "images/cheeses/roquefort-la-cave.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "Cheese Club"
   },
   {
     "id": "rubing",
@@ -116,7 +123,7 @@
       "Bryan: \"Dry and light, desires more goat flavour. Better with the salt.\""
     ],
     "image": "images/cheeses/rubing.jpg",
-    "tastedAt": "Shanghai, China"
+    "tastedAt": "a random Shanghai restaurant"
   },
   {
     "id": "camembert",
@@ -131,6 +138,8 @@
       "Thorin: \"A kind of autumnal bashfulness with crepuscular rays over the meadow having a strawberry yoghurt after a rose\""
     ],
     "image": "images/cheeses/camembert.jpg",
-    "tastedAt": "Hong Kong"
+    "tastedAt": "Hong Kong",
+    "boughtFrom": "M&S",
+    "boughtFromUrl": "https://www.marksandspencer.hk/en/food/products/camembert/60482132"
   }
 ]

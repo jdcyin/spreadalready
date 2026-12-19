@@ -370,6 +370,21 @@
       cheese.tastedAt ? 'Tasted in ' + cheese.tastedAt : ''
     ].filter(Boolean);
     meta.textContent = metaParts.join(' · ');
+
+    if (cheese.boughtFrom) {
+      var source = document.createElement('div');
+      source.className = 'card-source';
+      source.appendChild(document.createTextNode('Bought from '));
+      var sourceName = document.createElement(cheese.boughtFromUrl ? 'a' : 'span');
+      sourceName.textContent = cheese.boughtFrom;
+      if (cheese.boughtFromUrl) {
+        sourceName.href = cheese.boughtFromUrl;
+        sourceName.target = '_blank';
+        sourceName.rel = 'noopener';
+      }
+      source.appendChild(sourceName);
+      meta.appendChild(source);
+    }
     cardBody.appendChild(meta);
 
     var notes = document.createElement('div');
