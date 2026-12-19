@@ -117,5 +117,20 @@
     ],
     "image": "images/cheeses/rubing.jpg",
     "tastedAt": "Shanghai, China"
+  },
+  {
+    "id": "camembert",
+    "name": "Camambert",
+    "region": "Camembert, Normandie, France",
+    "latitude": 48.8926,
+    "longitude": 0.1775,
+    "dateTasted": "2026-12-02",
+    "notes": [
+      "Daniel: \"An umptuousness that's kind of ... a memory of a swiss alp fondue.. without, the intensity of gruyere. Less nutty than gruyere.\"",
+      "Jezer: \"I'm getting two vibes here (repeated), one is like soggy biscuits? two is like baby vomit\"",
+      "Thorin: \"A kind of autumnal bashfulness with crepuscular rays over the meadow having a strawberry yoghurt after a rose\""
+    ],
+    "image": "images/cheeses/camembert.jpg",
+    "tastedAt": "Hong Kong"
   }
 ]
