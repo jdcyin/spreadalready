@@ -106,7 +106,10 @@
   controls.enableDamping = true;
   controls.dampingFactor = 0.08;
   controls.enableZoom = true;
-  controls.minDistance = 130; // globe radius is 100 — don't let the camera clip into the surface
+  // Globe radius is 100. Allowed to get fairly close (altitude ~0.1) so pins
+  // only tens of km apart (e.g. the two Normandy camemberts) can be zoomed
+  // apart far enough to click individually.
+  controls.minDistance = 110;
   controls.maxDistance = 380; // a bit past the default 330 framing, not unbounded
   controls.zoomSpeed = 0.6;
   controls.enablePan = false;
@@ -292,8 +295,9 @@
 
     openCard();
 
+    // Turn to face the pin and return to the starting zoom level.
     var dur = reduceMotion ? 0 : 900;
-    world.pointOfView({ lat: loc.lat, lng: loc.lng }, dur);
+    world.pointOfView({ lat: loc.lat, lng: loc.lng, altitude: fittedDistance() / globeRadius - 1 }, dur);
   }
 
   function positionCard(markerX, markerY) {
