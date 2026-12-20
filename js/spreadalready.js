@@ -24,8 +24,10 @@
   var MOON_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"></path></svg>';
 
   // Theme resolution order: an explicit ?theme= link, then a saved manual choice,
-  // then whatever the OS/browser prefers. The toggle button always writes a manual
-  // choice, which then wins over the system preference from then on.
+  // then the site default — dark, set via data-theme="dark" on <html> in
+  // index.html (so there's no light flash before this script runs). The OS
+  // light/dark preference is no longer used. The toggle button always writes
+  // a manual choice, which then wins from then on.
   var themeOverride = new URLSearchParams(location.search).get('theme');
   if (themeOverride === 'light' || themeOverride === 'dark') {
     document.documentElement.setAttribute('data-theme', themeOverride);
